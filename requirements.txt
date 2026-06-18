@@ -1,0 +1,5 @@
+gTTS
+sounddevice
+scipy
+pydub
+numpy
